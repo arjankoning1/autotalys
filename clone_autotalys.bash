@@ -75,8 +75,8 @@ clone fudge \
 #
 # Put the main installation script at the top level
 #
-mv autotalys_tools/bin/install_autotalys.bash .
 chmod +x install_autotalys.bash
+ln -sfn autotalys_tools/bin/install_autotalys.bash install_autotalys.bash
 
 echo
 echo "Autotalys source tree created."
